@@ -12,4 +12,4 @@ Denna sida ska innehålla en lista av alla pålitliga tillägg som communitien h
 Denna sida ska innehålla en utförlig referens för alla klasser, funktioner, definitioner och så vidare utvecklare kan använda för att skriva sina egna tillägg.
 
 # Logs
-* [Fredag 29/09](29-09.md)
+* [Fredag 29/09](29-09)
