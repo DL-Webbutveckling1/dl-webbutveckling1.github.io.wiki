@@ -37,6 +37,14 @@ Stil och design för HTML elementen samt implementering av responsiv design.
 Detta inkluderar saker såsom utvärdering, dokumentation och reflektion över projektet i helhet.
 
 ### Tidsplan
+```mermaid
+gantt
+  title A Gantt Diagram
+  dateFormat YYYY-MM-DD
+  section Section
+    A task          :a1, 2014-01-01, 30d
+    Another task    :after a1, 20d
+```
 
 # Logs
 * [Fredag 29/09](29-09)
