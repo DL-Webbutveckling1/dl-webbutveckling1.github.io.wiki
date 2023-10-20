@@ -39,11 +39,21 @@ Detta inkluderar saker såsom utvärdering, dokumentation och reflektion över p
 ### Tidsplan
 ```mermaid
 gantt
-  title A Gantt Diagram
+  title Tidsplan Artemis Website
   dateFormat YYYY-MM-DD
-  section Section
-    A task          :a1, 2014-01-01, 30d
-    Another task    :after a1, 20d
+  section Första Draft
+    Figma Wireframes :a1, 2023-11-06, 7d
+    HTML Struktur :a2, after a1, 7d
+    CSS Stilar :a3, after a2, 14d
+    JavaScript Funktionalitet :a4, after a3, 7d
+    Backend :a5, after a4, 7d
+  section Klarställd sida
+    Skapa API-referens :b1, 2023-11-06, 42d
+    Implementera API-referens :b2, 2024-01-23, 7d
+    Testning :b3, after b2, 14d
+    Deployment och Lansering :b4, after b3, 4d
+    Uppföljning :b5, after b4, 3d
+    Efterarbete :b6, after b5, 7d
 ```
 
 # Logs
