@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Mermaid Diagram Renderer</title>
+</head>
+<body>
+    <!-- Example code block with Mermaid syntax -->
+    <pre lang="mermaid">
+        graph TD
+        A-->B
+        A-->C
+        B-->D
+        C-->D
+    </pre>
+
+    <!-- JavaScript to render Mermaid diagrams -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.0.0/mermaid.min.js"></script>
+    <script>
+        // Function to render Mermaid diagrams
+        function renderMermaidDiagrams() {
+            const mermaidBlocks = document.querySelectorAll('pre[lang="mermaid"]');
+            
+            mermaidBlocks.forEach(function(block) {
+                const mermaidCode = block.textContent.trim();
+                const container = document.createElement('div');
+                const svgContainer = document.createElement('div');
+                
+                container.className = 'mermaid-container';
+                svgContainer.className = 'mermaid-svg-container';
+                block.parentNode.insertBefore(container, block);
+                container.appendChild(block);
+                container.appendChild(svgContainer);
+                
+                mermaid.mermaidAPI.render('mermaid-svg-' + Math.random().toString(36).substr(2, 9), mermaidCode, function(svg) {
+                    svgContainer.innerHTML = svg;
+                });
+            });
+        }
+
+        // Check if JavaScript is enabled and render Mermaid diagrams
+        renderMermaidDiagrams();
+    </script>
+</body>
+</html>
