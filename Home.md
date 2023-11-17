@@ -42,8 +42,8 @@ gantt
   title Tidsplan Artemis Website
   dateFormat YYYY-MM-DD
   section Första Draft
-    Figma Wireframes :a1, 2023-11-06, 7d
-    HTML Struktur :a2, after a1, 7d
+    Figma Wireframes :a1, 2023-11-06, 14d
+    HTML Struktur :a2, 2023-11-06, 14d
     CSS Stilar :a3, after a2, 14d
     JavaScript Funktionalitet :a4, after a3, 7d
     Backend :a5, after a4, 7d
