@@ -59,3 +59,4 @@ gantt
 # Logs
 * [Fredag 29/09](29-09)
 * [Tisdag 02/10](02-10)
+* [Tisdag 05/12](05-12)
